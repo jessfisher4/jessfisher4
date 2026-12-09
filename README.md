@@ -1,4 +1,4 @@
-# Hello and welcome to my Github profile!
+# Hello! Welcome to my Github profile!
 
 ## About Me
 
